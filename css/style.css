@@ -24,14 +24,14 @@ body {
 
 .home {
   position: relative;
-  padding-bottom: 150px;
+  padding-bottom: 250px;
 }
 
 .sticker {
   position: absolute;
   bottom: 0px;
   right: 0px;
-  width: 300px;
+  width: 400px;
   z-index: 1;
   animation: metla 3s ease-in-out infinite;
 }
@@ -294,3 +294,26 @@ body {
   line-height: 1.5;
   color: #1a1a2e;
 }
+
+.search-input {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 30px auto 0;
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #f1cd57;
+  background: none;
+  color: #eaeaea;
+}
+
+.search-input::placeholder {
+  color: #9a9a9a;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 10px #f7f2af;
+}
+
